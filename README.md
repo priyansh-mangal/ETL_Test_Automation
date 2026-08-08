@@ -10,6 +10,7 @@ Python-based ETL automation testing framework using:
 ## Features
 
 - Duplicate Validation
+- Uniqueness Validation
 - Null Validation
 - Row Count Validation
 - Column Validation

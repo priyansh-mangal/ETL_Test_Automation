@@ -26,6 +26,14 @@ def test_checkTotalCount(target_df):
     logging.info(f"Total Count: {totalcount}")
 
     assert totalcount > 0, "No records found"
+    print(f"count ={len(target_df)}")
+
+#check uniqueness in primary key column
+def test_uniqueness_check(target_df):
+    total_count  = target_df["s no."].count()
+    un_count = len(target_df["s no."].unique())
+    assert total_count == un_count, "Primary key constraint in the file"
+
 
 #check duplicates in a csv file
 def test_checkDuplicate(target_df):
@@ -40,6 +48,7 @@ def test_checkDuplicate(target_df):
 def test_validateColumns(target_df):
 
     expected_columns = [
+        "s no.",
         "end_station_name",
         "num"
     ]
